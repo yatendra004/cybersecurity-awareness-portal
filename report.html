@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Report Suspicious Link</title>
+    <style>
+       input, textarea, select {
+       padding: 8px;
+       border-radius: 5px;
+       width: 60%;
+    }
+
+    button {
+       background-color: #00ff88;
+       color: black;
+       padding: 10px 20px;
+       border: none;
+       border-radius: 5px;
+       font-weight: bold;
+       cursor: pointer;
+    }
+
+    button:hover {
+       background-color: #00cc6a;
+    }
+    </style>
+
+</head>
+<body style="font-family: Arial, sans-serif; margin: 40px; background-color: #0d1117; color: white;">
+
+<h1 style="color: #00ff88;">Report Suspicious Link</h1>
+
+<form>
+
+<label><b>Suspicious URL:</b></label><br> <input type="text" placeholder="https://example.com" size="50"><br><br>
+
+<label><b>Report Type:</b></label><br> <select> <option>Phishing</option> <option>Malware</option> <option>Spam</option> <option>Fake Website</option> <option>Other</option> </select><br><br>
+
+<label><b>Description:</b></label><br>
+
+<textarea rows="5" cols="50"
+placeholder="Describe why this link looks suspicious"></textarea><br><br>
+
+<button type="button" onclick="submitReport()">Submit Report</button>
+
+<p id="message"></p>
+
+</form>
+
+<script>
+function submitReport() {
+    document.getElementById("message").innerHTML =
+    "✅ Report Submitted Successfully! Thank you for helping improve cybersecurity awareness.";
+}
+</script>
+
+<br>
+<a href="index.html">Back to Home</a>
+
+<footer style="margin-top:40px; text-align:center; color:gray;">
+    © 2026 Cybersecurity Awareness Portal | Developed by Budhireddy Yatendra
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cybersecurity Quiz</title>
+
+    <style>
+    button {
+        background-color: #00ff88;
+        color: black;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #00cc6a;
+    }
+
+    a {
+        color: #58a6ff;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+    </style>
+
+</head>
+<body style="font-family: Arial, sans-serif; margin: 40px; background-color: #0d1117; color: white;">
+
+<h1 style="color:#00ff88;">Cybersecurity Awareness Quiz</h1>
+
+<h2>Score: <span id="score">0</span> / 25</h2>
+
+<p><b>Question 1:</b> What should you do if an email asks for your bank password?</p>
+<input type="radio" name="q1" value="wrong"> Send the password<br>
+<input type="radio" name="q1" value="correct"> Verify through the bank's official website<br>
+<input type="radio" name="q1" value="wrong"> Ignore security warnings<br><br>
+
+<p><b>Question 2:</b> Which password is strongest?</p>
+<input type="radio" name="q2" value="wrong"> 123456<br>
+<input type="radio" name="q2" value="correct"> P@ssW0rd!92X<br>
+<input type="radio" name="q2" value="wrong"> password<br><br>
+
+<p><b>Question 3:</b> What does 2FA mean?</p>
+<input type="radio" name="q3" value="correct"> Two-Factor Authentication<br>
+<input type="radio" name="q3" value="wrong"> Two File Access<br>
+<input type="radio" name="q3" value="wrong"> Two Firewall Alerts<br><br>
+
+<p><b>Question 4:</b> What is a phishing attack?</p>
+<input type="radio" name="q4" value="wrong"> A hardware upgrade<br>
+<input type="radio" name="q4" value="correct"> A scam to steal information<br>
+<input type="radio" name="q4" value="wrong"> A software update<br><br>
+
+<p><b>Question 5:</b> Public Wi-Fi should be used carefully because:</p>
+<input type="radio" name="q5" value="wrong"> It makes devices faster<br>
+<input type="radio" name="q5" value="wrong"> It increases battery life<br>
+<input type="radio" name="q5" value="correct"> It may expose your data to attackers<br><br>
+
+<p><b>Question 6:</b> What is malware?</p>
+<input type="radio" name="q6" value="correct"> Malicious software designed to harm systems<br>
+<input type="radio" name="q6" value="wrong"> A type of web browser<br>
+<input type="radio" name="q6" value="wrong"> A secure password<br><br>
+
+<p><b>Question 7:</b> Why should you update software regularly?</p>
+<input type="radio" name="q7" value="wrong"> To make your computer heavier<br>
+<input type="radio" name="q7" value="correct"> To fix security vulnerabilities<br>
+<input type="radio" name="q7" value="wrong"> To reduce storage space<br><br>
+
+<p><b>Question 8:</b> What is a VPN used for?</p>
+<input type="radio" name="q8" value="wrong"> Playing video games faster<br>
+<input type="radio" name="q8" value="correct"> Securing internet traffic and privacy<br>
+<input type="radio" name="q8" value="wrong"> Charging a mobile phone<br><br>
+
+<p><b>Question 9:</b> What is ransomware?</p>
+<input type="radio" name="q9" value="correct"> Malware that locks files and demands payment<br>
+<input type="radio" name="q9" value="wrong"> A web search engine<br>
+<input type="radio" name="q9" value="wrong"> A type of firewall<br><br>
+
+<p><b>Question 10:</b> What is social engineering?</p>
+<input type="radio" name="q10" value="wrong"> Building social media apps<br>
+<input type="radio" name="q10" value="correct"> Manipulating people to reveal sensitive information<br>
+<input type="radio" name="q10" value="wrong"> Designing computer hardware<br><br>
+
+<p><b>Question 11:</b> What should you do before downloading a file?</p>
+<input type="radio" name="q11" value="correct"> Verify the source is trusted<br>
+<input type="radio" name="q11" value="wrong"> Download everything immediately<br>
+<input type="radio" name="q11" value="wrong"> Disable antivirus software<br><br>
+
+<p><b>Question 12:</b> What is the purpose of a firewall?</p>
+<input type="radio" name="q12" value="wrong"> Increase monitor brightness<br>
+<input type="radio" name="q12" value="correct"> Filter and control network traffic<br>
+<input type="radio" name="q12" value="wrong"> Speed up typing<br><br>
+
+<p><b>Question 13:</b> Which is a sign of a phishing website?</p>
+<input type="radio" name="q13" value="correct"> Misspelled URLs and suspicious design<br>
+<input type="radio" name="q13" value="wrong"> HTTPS and a valid certificate<br>
+<input type="radio" name="q13" value="wrong"> Official company domain<br><br>
+
+<p><b>Question 14:</b> Why should you lock your computer when away?</p>
+<input type="radio" name="q14" value="correct"> To prevent unauthorized access<br>
+<input type="radio" name="q14" value="wrong"> To improve internet speed<br>
+<input type="radio" name="q14" value="wrong"> To save battery only<br><br>
+
+<p><b>Question 15:</b> What is cybersecurity primarily concerned with?</p>
+<input type="radio" name="q15" value="correct"> Protecting systems, networks, and data<br>
+<input type="radio" name="q15" value="wrong"> Building computer hardware only<br>
+<input type="radio" name="q15" value="wrong"> Designing websites only<br><br>
+
+<p><b>Question 16:</b> What should you do if you receive an unexpected attachment?</p>
+<input type="radio" name="q16" value="wrong"> Open it immediately<br>
+<input type="radio" name="q16" value="correct"> Verify the sender before opening<br>
+<input type="radio" name="q16" value="wrong"> Forward it to everyone<br><br>
+
+<p><b>Question 17:</b> What is a data breach?</p>
+<input type="radio" name="q17" value="correct"> Unauthorized access to sensitive data<br>
+<input type="radio" name="q17" value="wrong"> A faster internet connection<br>
+<input type="radio" name="q17" value="wrong"> A software update<br><br>
+
+<p><b>Question 18:</b> Why should you use unique passwords?</p>
+<input type="radio" name="q18" value="correct"> To reduce the impact of one account being compromised<br>
+<input type="radio" name="q18" value="wrong"> To make accounts easier to guess<br>
+<input type="radio" name="q18" value="wrong"> To avoid logging in<br><br>
+
+<p><b>Question 19:</b> Which is a secure practice?</p>
+<input type="radio" name="q19" value="wrong"> Sharing passwords with friends<br>
+<input type="radio" name="q19" value="correct"> Enabling multi-factor authentication<br>
+<input type="radio" name="q19" value="wrong"> Clicking unknown links<br><br>
+
+<p><b>Question 20:</b> What should you check before entering credentials on a website?</p>
+<input type="radio" name="q20" value="wrong"> The website color theme<br>
+<input type="radio" name="q20" value="correct"> The URL and legitimacy of the site<br>
+<input type="radio" name="q20" value="wrong"> The number of images on the page<br><br>
+
+<p><b>Question 21:</b> What is the safest way to store passwords?</p>
+<input type="radio" name="q21" value="wrong"> In a text file on the desktop<br>
+<input type="radio" name="q21" value="correct"> Using a password manager<br>
+<input type="radio" name="q21" value="wrong"> Writing them in public forums<br><br>
+
+<p><b>Question 22:</b> What does HTTPS indicate?</p>
+<input type="radio" name="q22" value="correct"> The connection is encrypted<br>
+<input type="radio" name="q22" value="wrong"> The website is always safe<br>
+<input type="radio" name="q22" value="wrong"> The website is government-approved<br><br>
+
+<p><b>Question 23:</b> What is social media oversharing?</p>
+<input type="radio" name="q23" value="correct"> Sharing too much personal information online<br>
+<input type="radio" name="q23" value="wrong"> Using strong passwords<br>
+<input type="radio" name="q23" value="wrong"> Updating software regularly<br><br>
+
+<p><b>Question 24:</b> What should you do after a suspected account compromise?</p>
+<input type="radio" name="q24" value="correct"> Change passwords immediately and enable MFA<br>
+<input type="radio" name="q24" value="wrong"> Ignore it<br>
+<input type="radio" name="q24" value="wrong"> Share the account with friends<br><br>
+
+<p><b>Question 25:</b> What is the main goal of cybersecurity awareness training?</p>
+<input type="radio" name="q25" value="wrong"> Increase internet speed<br>
+<input type="radio" name="q25" value="wrong"> Improve computer graphics<br>
+<input type="radio" name="q25" value="correct"> Help users recognize and avoid security threats<br><br>
+
+<button onclick="checkQuiz()">Submit Quiz</button>
+
+<p id="result"></p>
+
+<script>
+function checkQuiz() {
+    let score = 0;
+
+    const questions = ["q1","q2","q3","q4","q5","q6","q7","q8","q9","q10","q11","q12","q13","q14","q15","q16","q17","q18","q19","q20","q21","q22","q23","q24","q25"];
+
+    for (let q of questions) {
+        let answers = document.getElementsByName(q);
+
+        for (let i = 0; i < answers.length; i++) {
+            if (answers[i].checked && answers[i].value === "correct") {
+                score++;
+            }
+        }
+    }
+
+    document.getElementById("score").innerHTML = score;
+    document.getElementById("result").innerHTML =
+        "You scored " + score + " out of 25";
+}
+</script>
+
+<br><br> <a href="index.html">Back to Home</a>
+
+<footer style="margin-top:40px; text-align:center; color:gray;">
+    © 2026 Cybersecurity Awareness Portal | Developed by Budhireddy Yatendra
+</footer>
+
+</body>
+</html>
